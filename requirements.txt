@@ -1,8 +1,10 @@
 nltk
 spacy
 numpy
+scipy
 flask
 pandas
+joblib
 seaborn
 requests
 wordcloud
