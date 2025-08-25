@@ -1,0 +1,12 @@
+nltk
+spacy
+numpy
+flask
+pandas
+seaborn
+requests
+wordcloud
+streamlit
+matplotlib
+pickle-mixin
+scikit-learn
